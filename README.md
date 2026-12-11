@@ -1,21 +1,19 @@
-# RL
+# RL notes
 
-学习强化学习
+## 学习路线
 
-主要内容：
+1. 基本概念
 
-1.基本概念
+2. Bellman Equation
 
-2.Bellman Equation
+3. Bellman Optimality Equation
 
-3.BOE
+4. 值迭代与策略迭代
 
-4.值迭代与策略迭代
+5. 
 
-5.
+6. 
 
-6.
-
-7.
+7. 
 
 
